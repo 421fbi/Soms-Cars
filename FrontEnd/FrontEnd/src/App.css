@@ -7,7 +7,8 @@
 .cars {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+  gap: 16px;
+  margin-top: 20px;
 }
 
 .car {
@@ -20,4 +21,62 @@
 
 .car h3 {
   margin-top: 0;
+}
+
+.sell-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.sell-link:hover {
+  background: #555;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.actions .sell-link {
+  min-width: 100px;
+  text-align: center;
+}
+
+.sell-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 30px auto;
+}
+
+.sell-form input,
+.sell-form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.sell-form button {
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.sell-form button:hover {
+  background: #555;
+}
+
+@media (max-width: 600px) {
+  .cars {
+    grid-template-columns: 1fr;
+  }
 }
