@@ -67,6 +67,8 @@ Open:
 
 http://localhost:5173
 
+(Sometimes the server is dead because it's running on a laptop.)
+
 ## API Endpoints
 
 | Method | Endpoint | Description |
