@@ -1,0 +1,23 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.cars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.car {
+  padding: 20px;
+  border: 1px solid #444;
+  border-radius: 12px;
+  background: #222;
+  color: white;
+}
+
+.car h3 {
+  margin-top: 0;
+}
